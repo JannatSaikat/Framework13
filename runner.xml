@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Suite1" verbose="1" >
+
+    <listeners>
+        <listener class-name="Listener1"></listener>
+    </listeners>
+
+
+    <test name="Regression1">
+        <groups>
+            <run>
+                <exclude name="ss"/>
+            </run>
+        </groups>
+
+
+        <classes>
+            <class name="HomeTest"></class>
+            <class name="CartTest"></class>
+        </classes>
+    </test>
+</suite>
+
